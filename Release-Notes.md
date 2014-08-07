@@ -3,6 +3,21 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.6
+Added help urls, summary page, better progress indicators, and a couple of bug fixes.
+
+*Details:*
+
+- Added help urls
+- Updated Git page to not be github specific.
+- Added summary page
+- Make progress page running/complete state more obvious
+- Auto-advance from progress unless show details has been clicked
+- Updated copy on summary screen
+- Fix for attempting to create storage twice on storage page if validate is run multiple times
+- Fix for key error when trying to hide nonexistent widget on project name page
+
+
 # v0.0.5
 Visual polish
 
@@ -37,6 +52,8 @@ Local Storage management.
 
 # v0.0.1
 Initial release to app store.
+
+
 
 
 
