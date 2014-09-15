@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.8
+#26172: Repeated sentence in Select Configuration Location screen
+
 # v0.0.7
 Fix for extra directories being created when editing project path name
 
@@ -55,6 +58,8 @@ Local Storage management.
 
 # v0.0.1
 Initial release to app store.
+
+
 
 
 
