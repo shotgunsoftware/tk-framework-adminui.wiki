@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.10
+Fixes missing button on setup summary
+
+*Details:*
+
+Fixes missing 'Done' button on project setup summary page.
+
+
 # v0.0.9
 #26165: [desktop] Disable window manager close button on the setup project wizard
 
@@ -61,6 +69,8 @@ Local Storage management.
 
 # v0.0.1
 Initial release to app store.
+
+
 
 
 
