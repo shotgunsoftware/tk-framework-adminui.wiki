@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.12
+Primary paths disappear when clicking on back/continue
+
+*Details:*
+
+As a Toolkit user, I want to be able to click on the back button and continue again without loosing the primary paths
+
+
 # v0.0.11
 Prevents closing wizard prematurely while setup project is running.
 
@@ -72,6 +80,8 @@ Local Storage management.
 
 # v0.0.1
 Initial release to app store.
+
+
 
 
 
