@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.13
+Add a note to the setup project UI explaining locked storages
+
+*Details:*
+
+Makes disabled color more obvious and adds a lock icon to make it more user-friendly.
+
+
 # v0.0.12
 Primary paths disappear when clicking on back/continue
 
@@ -80,6 +88,8 @@ Local Storage management.
 
 # v0.0.1
 Initial release to app store.
+
+
 
 
 
