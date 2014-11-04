@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.14
+Unable to click on the back button to change config path
+
+*Details:*
+
+Allow users to click on the back button to change the configuration folder path if an invalid value is entered
+
+
 # v0.0.13
 Add a note to the setup project UI explaining locked storages
 
@@ -88,6 +96,8 @@ Local Storage management.
 
 # v0.0.1
 Initial release to app store.
+
+
 
 
 
