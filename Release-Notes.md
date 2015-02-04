@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.1
+Fix issue with disappearing path names in project setup
+
 # v0.1.0
 Added flame as a default configuration option.
 
@@ -102,6 +105,8 @@ Local Storage management.
 
 # v0.0.1
 Initial release to app store.
+
+
 
 
 
