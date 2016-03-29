@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.3
+**2016-Mar-29**
+
+The Help button now takes users to the new Toolkit support page.
+
 # v0.1.2
 The tooltip for locked storage is now more explicit.
 
@@ -108,6 +113,8 @@ Local Storage management.
 
 # v0.0.1
 Initial release to app store.
+
+
 
 
 
