@@ -6,12 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.1.4
 **2016-Apr-11**
 
-Allow selecting a .zip archive of an existing config
-
-*Details:*
-
-Previously there was no option in SG Desktop to select a .zip file when setting up a project based on an existing config on disk. Now you can choose to select a .zip file or a directory.
-
+_(NOT RELEASED)_ Allow selecting a .zip archive of an existing config
 
 # v0.1.3
 **2016-Mar-29**
