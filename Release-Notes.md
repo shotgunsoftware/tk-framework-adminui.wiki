@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.1
+**2018-Apr-11**
+
+Bumps the minimum core required to v0.18.142
+
 # v0.3.0
 **2018-Mar-26**
 
@@ -148,6 +153,8 @@ Local Storage management.
 
 # v0.0.1
 Initial release to app store.
+
+
 
 
 
