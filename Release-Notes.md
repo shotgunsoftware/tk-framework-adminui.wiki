@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.0
+**2018-Oct-04**
+
+Adds support for distributed configs in the setup wizard
+
 # v0.4.0
 **2018-Oct-03**
 
@@ -163,6 +168,8 @@ Local Storage management.
 
 # v0.0.1
 Initial release to app store.
+
+
 
 
 
