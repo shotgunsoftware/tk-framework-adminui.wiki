@@ -6,7 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.6.1
 **2020-Oct-14**
 
-Fixes an issue where the cancel button wouldn't show when the project setup failed.
+Small bug fixes
+
+**Details:**
+- Fixes an issue where the cancel button wouldn't show when the project setup failed.
+- Configuration paths picked via the browse dialog on Windows, now produce a path using back slashes rather than forward slashes. This means it should no longer fail validation when proceeding to the next step in the wizard.
 
 # v0.6.0
 **2020-Jul-15**
