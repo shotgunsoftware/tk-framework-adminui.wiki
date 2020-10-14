@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.6.1
 **2020-Oct-14**
 
-Small bug fixes
+Small bug fixes.
 
 **Details:**
 - Fixes an issue where the cancel button wouldn't show when the project setup failed.
