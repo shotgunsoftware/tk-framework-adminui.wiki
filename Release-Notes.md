@@ -7,7 +7,7 @@ questions about a particular release, don't hesitate to contact our support team
 **2024-Sep-9**
 
 - Use QTextCursor Enum for Qt6
-- New build resrouces yml
+- New build resources YML
 
 # v0.7.6
 **2024-Mar-26**
